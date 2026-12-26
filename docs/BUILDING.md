@@ -10,6 +10,7 @@ viewer/runtime targets remain separate and are described in the dated
 git clone --recurse-submodules https://github.com/EstebanPdN/super-mario-64-3ds.git
 cd super-mario-64-3ds
 python3 scripts/check-repository.py
+python3 tools/setup_dependencies.py --backend-only
 cmake -S . -B build/host -DCMAKE_BUILD_TYPE=Debug
 cmake --build build/host --parallel 4
 ctest --test-dir build/host --output-on-failure
@@ -36,9 +37,9 @@ reference checkouts. It downloads public source only. Existing mismatched
 revisions or tracked content edits cause a visible error instead of a reset.
 Pins are explained in [Upstream](UPSTREAM.md).
 
-For source/host contract tests alone, use
-`python3 tools/setup_dependencies.py --backend-only`. This fetches the public
-backend headers without preparing the movement reference or any game data.
+The `--backend-only` step above fetches the public headers and matrix
+routines required by the portable tests. It leaves the movement reference
+and game data untouched.
 
 The movement reference defaults to `build/dependencies/sm64-port-3ds/`.
 An existing local reference can be selected explicitly:

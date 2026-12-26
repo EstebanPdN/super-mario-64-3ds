@@ -9,17 +9,17 @@ inputs and limitations whenever reporting runtime results.
 
 ```sh
 python3 scripts/check-repository.py
+python3 tools/setup_dependencies.py --backend-only
 cmake -S . -B build/host -DCMAKE_BUILD_TYPE=Debug \
   -DSM64DS_ENABLE_SANITIZERS=ON
 cmake --build build/host --parallel 4
 ctest --test-dir build/host --output-on-failure
 python3 tests/test_build_tools.py
-python3 tools/setup_dependencies.py --backend-only
 python3 tests/integrated_audio_save/run.py
 ```
 
-These use authored/synthetic inputs or temporary files. The audio/storage
-runner also consumes public decompilation headers, fetched by the explicit
+These use authored/synthetic inputs or temporary files. The renderer tests
+and audio/storage runner use the pinned public sources fetched by the
 preparation step above. They do not require
 the game ROM, extracted resources, saves or an emulator. CTest covers shared
 parsers/math and the registered integration helpers; `assert` remains active

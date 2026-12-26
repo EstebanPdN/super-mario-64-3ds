@@ -35,6 +35,11 @@ target_include_directories(sm64ds_renderer_game_hooks PUBLIC source/integrated_n
   third_party/sm64ds-3ds/sm64ds-decomp/include)
 target_compile_options(sm64ds_renderer_game_hooks PRIVATE -Wall -Wextra -Werror)
 if(NOT NINTENDO_3DS)
+  if(NOT EXISTS "${PROJECT_SOURCE_DIR}/third_party/sm64ds-3ds/sm64ds-decomp/src/MulMat3x3Mat3x3.c"
+      OR NOT EXISTS "${PROJECT_SOURCE_DIR}/third_party/sm64ds-3ds/sm64ds-decomp/src/MulMat4x3Mat4x3.c")
+    message(FATAL_ERROR "Missing backend sources. From the repository root, run "
+                        "python3 tools/setup_dependencies.py --backend-only before configuring.")
+  endif()
   target_compile_definitions(sm64ds_renderer_game_hooks PUBLIC SM64DS_PLATFORM_PC=1)
 endif()
 set(SM64DS_NATIVE_CATALOG_HEADER "" CACHE FILEPATH "Private generated native model catalog; no source graphics commands")

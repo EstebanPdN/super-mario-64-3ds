@@ -27,6 +27,7 @@ sus ubicaciones privadas. Las rutas del ejecutable continúan en
 ## Comprobación portable
 
 ```sh
+python3 tools/setup_dependencies.py --backend-only
 cmake -S . -B build/host -DCMAKE_BUILD_TYPE=Debug \
   -DSM64DS_ENABLE_SANITIZERS=ON
 cmake --build build/host --parallel 4

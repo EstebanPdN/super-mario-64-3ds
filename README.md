@@ -124,6 +124,7 @@ compiler. Clone with the public motion-library submodule:
 git clone --recurse-submodules https://github.com/EstebanPdN/super-mario-64-3ds.git
 cd super-mario-64-3ds
 python3 scripts/check-repository.py
+python3 tools/setup_dependencies.py --backend-only
 cmake -S . -B build/host -DCMAKE_BUILD_TYPE=Debug
 cmake --build build/host --parallel 4
 ctest --test-dir build/host --output-on-failure

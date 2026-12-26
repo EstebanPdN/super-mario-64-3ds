@@ -3,6 +3,11 @@
 Releases are published on GitHub. Local BUILD numbers identify test
 candidates; each release names the BUILD it ships.
 
+## Unreleased
+
+- The portable build now explains how to fetch missing renderer test sources
+  before CMake configures the host tests.
+
 ## v1.0 — BUILD 185, 2026-12-09
 
 > [!IMPORTANT]
