@@ -1,7 +1,19 @@
 <h1 align="center">Super Mario 64 3DS</h1>
 
 <p align="center">
-  A native Super Mario 64 DS port for Nintendo 3DS.
+  <a href="https://github.com/EstebanPdN/super-mario-64-3ds/releases"><img src="https://img.shields.io/github/v/release/EstebanPdN/super-mario-64-3ds?include_prereleases&amp;sort=date&amp;display_name=tag&amp;label=release&amp;color=207451" alt="Newest release including prereleases" height="22"></a>
+  <a href="docs/COMPATIBILITY.md"><img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Festebanpdn.github.io%2Fforge-store.html&amp;query=%28%2F%2F%2A%5B%40data-store-repo%3D%27EstebanPdN%2Fsuper-mario-64-3ds%27%5D%2F%2F%2A%5B%40class%3D%27store-chip+is-console%27%5D%29%5B1%5D&amp;label=platform&amp;color=466982" alt="3DS compatibility in the Forge catalog" height="22"></a>
+  <a href="https://github.com/EstebanPdN/super-mario-64-3ds/releases"><img src="https://img.shields.io/github/downloads/EstebanPdN/super-mario-64-3ds/total?label=downloads&amp;color=29698A" alt="Downloads of all GitHub release assets, including checksums and QR codes" height="22"></a>
+  <a href="https://github.com/EstebanPdN/super-mario-64-3ds/actions/workflows/host.yml"><img src="https://img.shields.io/github/actions/workflow/status/EstebanPdN/super-mario-64-3ds/host.yml?branch=main&amp;label=host" alt="Status of host" height="22"></a>
+  <a href="https://github.com/EstebanPdN/super-mario-64-3ds"><img src="https://img.shields.io/github/stars/EstebanPdN/super-mario-64-3ds?style=flat&amp;color=a56c19&amp;label=stars" alt="GitHub stars" height="22"></a>
+</p>
+
+<p align="center">
+  <img src="docs/images/showcase-rounded.webp" alt="Super Mario 64 3DS on a New Nintendo 3DS XL: Yoshi in front of Peach’s Castle on the upper screen and the castle grounds map on the touch screen" width="1200">
+</p>
+
+<p align="center">
+  <strong>A native Super Mario 64 DS port for Nintendo 3DS.</strong>
 </p>
 
 <p align="center">
@@ -15,21 +27,13 @@
 </p>
 
 <p align="center">
-  <a href="docs/COMPATIBILITY.md"><img src="docs/images/badges/status.svg" alt="Status: stable" height="22"></a>
-  <a href="docs/COMPATIBILITY.md"><img src="docs/images/badges/platform.svg" alt="Target: Old and New Nintendo 3DS" height="22"></a>
-  <a href="LICENSE.md"><img src="docs/images/badges/license.svg" alt="Component-specific licenses" height="22"></a>
+  <a href="https://estebanpdn.github.io/"><img src="docs/images/website.svg" alt="Website" width="142" height="46"></a>
+  <a href="https://estebanpdn.github.io/discord"><img src="docs/images/discord-official.svg" alt="Join Discord" width="166" height="46"></a>
+  <a href="https://www.youtube.com/@EstebansForge"><img src="https://raw.githubusercontent.com/EstebanPdN/CitroGX/1954162cdf331aaa0b5793b4b95fcc43497b8c1d/docs/images/youtube.svg" alt="YouTube" width="142" height="46"></a>
+  <a href="https://www.patreon.com/c/EstebanPdN"><img src="docs/images/patreon.svg" alt="Support on Patreon" width="216" height="46"></a>
 </p>
 
-<p align="center">
-  <img src="docs/images/showcase-rounded.webp" alt="Super Mario 64 3DS on a New Nintendo 3DS XL: Yoshi in front of Peach’s Castle on the upper screen and the castle grounds map on the touch screen" width="1200">
-</p>
-
-<p align="center">
-  <a href="https://estebanpdn.github.io/super-mario-64-ds.html"><img src="docs/images/website.svg" alt="Visit Esteban’s Forge" width="142" height="46"></a>
-  <a href="https://discord.com/servers/esteban-s-forge-1533248895663210506"><img src="docs/images/discord-official.svg" alt="Join our Discord community" width="166" height="46"></a>
-  <!-- <a href="https://ko-fi.com/estebanpdn"><img src="docs/images/kofi.svg" alt="Support EstebanPdN on Ko-fi" width="190" height="46"></a> -->
-  <a href="https://www.patreon.com/c/EstebanPdN"><img src="docs/images/patreon.svg" alt="Support EstebanPdN on Patreon" width="216" height="46"></a>
-</p>
+<!-- <a href="https://ko-fi.com/estebanpdn"><img src="docs/images/kofi.svg" alt="Support EstebanPdN on Ko-fi" width="190" height="46"></a> -->
 
 A native Nintendo 3DS adaptation of **Super Mario 64 DS**, based on
 [Sébastien Breton’s native port](https://github.com/SebastienBreton/sm64ds-3ds)
@@ -63,6 +67,14 @@ and the [automatic test mode](docs/TEST_MODE.md) used to measure it.
 <a id="installation"></a>
 
 ## Download and installation
+
+<p align="center">
+  <a href="https://github.com/EstebanPdN/super-mario-64-3ds/releases/tag/v1.0"><strong>Stable v1.0</strong></a> · <a href="https://github.com/EstebanPdN/super-mario-64-3ds/releases/latest">Latest stable release</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/EstebanPdN/super-mario-64-3ds/releases/download/v1.0/Super-Mario-64-3DS-v1.0.cia"><img src="https://raw.githubusercontent.com/EstebanPdN/forge.store/7d0fe7bce5b8e6afb5bab1da6c8a1ad6afc90298/docs/images/download-cia.svg" alt="Download CIA (v1.0)" width="210" height="46"></a>
+</p>
 
 [**Installation and data preparation guide on Esteban’s Forge**](https://estebanpdn.github.io/super-mario-64-ds.html#install)
 
@@ -140,7 +152,7 @@ compatibility contracts to preserve.
 
 ## Community and bug reports
 
-[Join Discord](https://discord.com/servers/esteban-s-forge-1533248895663210506) for discussion and testing.
+[Join Discord](https://estebanpdn.github.io/discord) for discussion and testing.
 Use [GitHub issues](https://github.com/EstebanPdN/super-mario-64-3ds/issues) for
 reproducible bugs, including the visible BUILD number, console model and
 steps to reproduce. Review logs and captures before sharing them; full
@@ -177,7 +189,7 @@ do not grant rights to the game or its trademarks.
 
 <p align="center">
   <a href="https://estebanpdn.github.io/super-mario-64-ds.html">Esteban’s Forge</a> ·
-  <a href="https://discord.com/servers/esteban-s-forge-1533248895663210506">Discord</a> ·
+  <a href="https://estebanpdn.github.io/discord">Discord</a> ·
   <a href="docs/README.md">Documentation</a> ·
   <a href="docs/legal/CREDITS.md">Credits</a> ·
   <a href="docs/legal/THIRD_PARTY_NOTICES.md">Third-party notices</a><br>
