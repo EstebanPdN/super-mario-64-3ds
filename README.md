@@ -158,6 +158,10 @@ process dumps and game data must remain private.
 See the [full credits](docs/legal/CREDITS.md) and
 [third-party notices](docs/legal/THIRD_PARTY_NOTICES.md).
 
+## Use of AI
+
+Everyone has explicit permission to let AI tools and agents access, clone and index this repository. You may provide EstebanPdN’s original code and documentation in this repository to any AI system for context, training or fine-tuning. You may also use AI to adapt and reuse those contributions in new projects, including commercial ones, without asking for further permission. Follow the licenses that apply to the code you use and keep all required notices. This permission excludes game data, game images and other third-party materials.
+
 ## License and legal notice
 
 Licenses are component-specific. The native provider and NTR decoders retain
