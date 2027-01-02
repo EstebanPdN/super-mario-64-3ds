@@ -1,10 +1,10 @@
 <h1 align="center">Super Mario 64 3DS</h1>
 
 <p align="center">
-  <a href="https://github.com/EstebanPdN/super-mario-64-3ds/releases"><img src="https://img.shields.io/github/v/release/EstebanPdN/super-mario-64-3ds?include_prereleases&amp;sort=date&amp;display_name=tag&amp;label=release&amp;color=207451" alt="Newest release including prereleases" height="22"></a>
+  <a href="https://github.com/EstebanPdN/super-mario-64-3ds/releases"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Festebanpdn.github.io%2Fdata%2Fport-downloads.json&amp;query=%24.sm64ds.versions%5B0%5D.tag&amp;label=release&amp;color=207451&amp;cacheSeconds=3600" alt="Latest release including prereleases" height="22"></a>
   <a href="docs/COMPATIBILITY.md"><img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Festebanpdn.github.io%2Fforge-store.html&amp;query=%28%2F%2F%2A%5B%40data-store-repo%3D%27EstebanPdN%2Fsuper-mario-64-3ds%27%5D%2F%2F%2A%5B%40class%3D%27store-chip+is-console%27%5D%29%5B1%5D&amp;label=platform&amp;color=466982" alt="3DS compatibility in the Forge catalog" height="22"></a>
   <a href="https://github.com/EstebanPdN/super-mario-64-3ds/releases"><img src="https://img.shields.io/github/downloads/EstebanPdN/super-mario-64-3ds/total?label=downloads&amp;color=29698A" alt="Downloads of all GitHub release assets, including checksums and QR codes" height="22"></a>
-  <a href="https://github.com/EstebanPdN/super-mario-64-3ds/actions/workflows/host.yml"><img src="https://img.shields.io/github/actions/workflow/status/EstebanPdN/super-mario-64-3ds/host.yml?branch=main&amp;label=host" alt="Status of host" height="22"></a>
+  <a href="https://github.com/EstebanPdN/super-mario-64-3ds/issues"><img src="https://img.shields.io/github/issues/EstebanPdN/super-mario-64-3ds?label=issues&amp;color=7559A2" alt="Open issues" height="22"></a>
   <a href="https://github.com/EstebanPdN/super-mario-64-3ds"><img src="https://img.shields.io/github/stars/EstebanPdN/super-mario-64-3ds?style=flat&amp;color=a56c19&amp;label=stars" alt="GitHub stars" height="22"></a>
 </p>
 
@@ -13,17 +13,16 @@
 </p>
 
 <p align="center">
-  <strong>A native Super Mario 64 DS port for Nintendo 3DS.</strong>
+  <strong>A native port of <em>Super Mario 64 DS</em> for Old and New Nintendo 3DS.</strong>
 </p>
 
 <p align="center">
   <a href="#download-and-installation">Download</a> ·
-  <a href="https://estebanpdn.github.io/super-mario-64-ds.html#install">Data preparation guide</a> ·
   <a href="#features">Features</a> ·
-  <a href="#documentation">Documentation</a> ·
-  <a href="CHANGELOG.md">Changelog</a> ·
-  <a href="CONTRIBUTING.md">Contribute</a> ·
-  <a href="#community-and-bug-reports">Community</a>
+  <a href="#controls">Controls</a> ·
+  <a href="#building">Build guide</a> ·
+  <a href="#credits">Credits</a> ·
+  <a href="#community-and-bug-reports">Bug reports</a>
 </p>
 
 <p align="center">
@@ -33,43 +32,46 @@
   <a href="https://www.patreon.com/c/EstebanPdN"><img src="docs/images/patreon.svg" alt="Support on Patreon" width="216" height="46"></a>
 </p>
 
-<!-- <a href="https://ko-fi.com/estebanpdn"><img src="docs/images/kofi.svg" alt="Support EstebanPdN on Ko-fi" width="190" height="46"></a> -->
-
-A native Nintendo 3DS adaptation of **Super Mario 64 DS**, based on
-[Sébastien Breton’s native port](https://github.com/SebastienBreton/sm64ds-3ds)
-and [Tango’s decompilation](https://github.com/tangosdev/sm64ds-decomp), with
-analog movement, a touch interface and configurable camera and presentation.
-
-This project was developed with the help of [OpenAI Codex](https://openai.com/codex/) and [Claude Code](https://claude.com/product/claude-code). Learn more about the development process [here](AI_DEVELOPMENT.md).
-
-Runs on Old and New Nintendo 3DS: 30 FPS on Old 3DS and 60 FPS on New 3DS by
-default, with stereoscopic 3D.
+<p align="center">This project was developed with the help of <a href="https://openai.com/codex/">OpenAI Codex</a> and <a href="https://claude.com/product/claude-code">Claude Code</a>.</p>
 
 ## Features
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><strong>Explore with analog controls</strong><br>Circle Pad movement, touch controls and a free C-stick camera on compatible systems. Configurable movement modes.</td>
-    <td width="50%" valign="top"><strong>Made for two screens</strong><br>Native upper-screen 3D, stereoscopic presentation and dedicated lower-screen pause and options menus.</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><strong>Prepare once, load directly</strong><br>Forge 3DS Converter turns your European DS dump into one <code>data.sm64ds</code> file. The game loads it directly from the SD card.</td>
-    <td width="50%" valign="top"><strong>Keep settings and track problems</strong><br>Persistent options, audio controls, backup recovery and a visible BUILD number for reproducible bug reports.</td>
-  </tr>
-</table>
+Use the Circle Pad to run around Peach’s Castle. The lower screen shows the map and keeps the touch controls within reach.
 
-The original simulation keeps its 30 Hz clock. **Lock FPS** (30, 60 or
-Unlocked; 30 by default on Old 3DS and 60 on New 3DS) chooses whether each
-update also shows an interpolated image. This is not a claim of sustained
-60 FPS on either console model; see [compatibility and evidence](docs/COMPATIBILITY.md)
-and the [automatic test mode](docs/TEST_MODE.md) used to measure it.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/EstebanPdN/estebanpdn.github.io/8a0bf8b0bfa7a591c1e2abbf6f262931583fd488/public/assets/captures/super-mario-64-ds/castle-grounds.webp" alt="The castle grounds and map in Super Mario 64 3DS" width="720">
+</p>
+
+- Adjust movement sensitivity and the camera. On New 3DS, use the C-Stick to look around.
+- Set the depth with the 3D slider on 3DS models.
+- Choose 30 FPS, 60 FPS or Unlocked. The game still updates at 30 Hz and can draw intermediate frames. See [compatibility](docs/COMPATIBILITY.md).
+
+<a id="controls"></a>
+
+<details>
+<summary>Controls</summary>
+
+| Input | Current use |
+| --- | --- |
+| Circle Pad | Analog movement; configurable sensitivity and run threshold. |
+| A / B / X / Y, L / R | Game actions according to the selected controller and movement mode. |
+| C-stick | Configurable camera on compatible New systems. |
+| START | Open the in-game pause menu. |
+| Touch screen | Original interactions, pause, controller and options menus. |
+| 3D slider | Stereoscopic presentation where supported by the display path. |
+
+Developer capture shortcuts and their disk-space implications are described
+in [diagnostics](docs/DIAGNOSTICS.md).
+
+</details>
 
 <a id="installation"></a>
+<a id="releases"></a>
 
 ## Download and installation
 
 <p align="center">
-  <a href="https://github.com/EstebanPdN/super-mario-64-3ds/releases/tag/v1.0"><strong>Stable v1.0</strong></a> · <a href="https://github.com/EstebanPdN/super-mario-64-3ds/releases/latest">Latest stable release</a>
+  <a href="https://github.com/EstebanPdN/super-mario-64-3ds/releases/tag/v1.0"><strong>v1.0 files and release notes</strong></a> · <a href="https://github.com/EstebanPdN/super-mario-64-3ds/releases/latest">Latest stable release</a>
 </p>
 
 <p align="center">
@@ -95,36 +97,13 @@ The [build guide](docs/BUILDING.md) describes the public source reference and
 its development build. See [SD data and recovery](docs/SD-DATA.md) before
 replacing a previous installation.
 
-## Controls
+## Powered by CitroGX
 
-| Input | Current use |
-| --- | --- |
-| Circle Pad | Analog movement; configurable sensitivity and run threshold. |
-| A / B / X / Y, L / R | Game actions according to the selected controller and movement mode. |
-| C-stick | Configurable camera on compatible New systems. |
-| START | Open the in-game pause menu. |
-| Touch screen | Original interactions, pause, controller and options menus. |
-| 3D slider | Stereoscopic presentation where supported by the display path. |
+The development build uses [CitroGX](https://github.com/EstebanPdN/CitroGX) for DS models, textures and fog. The v1.0 release uses the earlier renderer. [Rendering notes](https://github.com/EstebanPdN/CitroGX/pull/6)
 
-Developer capture shortcuts and their disk-space implications are described
-in [diagnostics](docs/DIAGNOSTICS.md).
+## Building
 
-## Documentation
-
-| Guide | Purpose |
-| --- | --- |
-| [Documentation index](docs/README.md) | Current guides and historical investigations. |
-| [Compatibility](docs/COMPATIBILITY.md) | Supported input, model profiles and validation limits. |
-| [SD data](docs/SD-DATA.md) | ROM, companion, saves, settings and recovery. |
-| [Building](docs/BUILDING.md) | Source pins, SDK, private inputs and packaging. |
-| [Architecture](docs/ARCHITECTURE.md) | Startup, ownership, adapters, workers, caches and the native renderer. |
-| [Testing](docs/TESTING.md) | ROM-free checks, ARM gates and emulator/hardware evidence. |
-| [Test mode](docs/TEST_MODE.md) | The automatic SELECT+START level tour and its reports. |
-| [Repository map](docs/REPOSITORY.md) | File placement and maintenance conventions. |
-| [Source provenance](docs/UPSTREAM.md) | Dependencies, immutable pins and notices. |
-| [Roadmap](docs/ROADMAP.md) | Remaining acceptance work. |
-
-## Development
+<a id="development"></a>
 
 Requirements for portable checks: Git, Python 3.11+, CMake 3.20+ and a C++17
 compiler. Clone with the public motion-library submodule:
@@ -150,31 +129,30 @@ Citro3D, the pinned Python packages and the local inputs listed in
 those game inputs. [Contributing](CONTRIBUTING.md) explains the checks and
 compatibility contracts to preserve.
 
-## Community and bug reports
+<a id="documentation"></a>
 
-[Join Discord](https://estebanpdn.github.io/discord) for discussion and testing.
-Use [GitHub issues](https://github.com/EstebanPdN/super-mario-64-3ds/issues) for
-reproducible bugs, including the visible BUILD number, console model and
-steps to reproduce. Review logs and captures before sharing them; full
-process dumps and game data must remain private.
+<details>
+<summary>Documentation and guides</summary>
 
-## Credits
+| Guide | Purpose |
+| --- | --- |
+| [Documentation index](docs/README.md) | Current guides and historical investigations. |
+| [Compatibility](docs/COMPATIBILITY.md) | Supported input, model profiles and validation limits. |
+| [SD data](docs/SD-DATA.md) | ROM, companion, saves, settings and recovery. |
+| [Architecture](docs/ARCHITECTURE.md) | Startup, ownership, adapters, workers, caches and the native renderer. |
+| [Testing](docs/TESTING.md) | ROM-free checks, ARM gates and emulator/hardware evidence. |
+| [Test mode](docs/TEST_MODE.md) | The automatic SELECT+START level tour and its reports. |
+| [Repository map](docs/REPOSITORY.md) | File placement and maintenance conventions. |
+| [Source provenance](docs/UPSTREAM.md) | Dependencies, immutable pins and notices. |
+| [Roadmap](docs/ROADMAP.md) | Remaining acceptance work. |
 
-- Sébastien Breton and SM64DS 3DS contributors — the integrated native backend.
-- Tango and sm64ds-decomp contributors — reconstruction, data formats and decoders.
-- libsm64 and mkst/sm64-port contributors — the optional movement solver and reference logic.
-- devkitPro, libctru and Citro3D contributors — Nintendo 3DS development tools and libraries.
-- Nintendo — Super Mario 64 DS and original game content.
-- EstebanPdN — adaptation, interface, diagnostics and maintenance, with help from Codex and Claude Code.
+</details>
 
-See the [full credits](docs/legal/CREDITS.md) and
-[third-party notices](docs/legal/THIRD_PARTY_NOTICES.md).
+[Project page](https://estebanpdn.github.io/super-mario-64-ds.html) · [Changelog](CHANGELOG.md) · [Build checks](https://github.com/EstebanPdN/super-mario-64-3ds/actions/workflows/host.yml) · [How I developed this project](AI_DEVELOPMENT.md)
 
-## Use of AI
+<a id="license-and-legal-notice"></a>
 
-Everyone has explicit permission to let AI tools and agents access, clone and index this repository. You may provide EstebanPdN’s original code and documentation in this repository to any AI system for context, training or fine-tuning. You may also use AI to adapt and reuse those contributions in new projects, including commercial ones, without asking for further permission. Follow the licenses that apply to the code you use and keep all required notices. This permission excludes game data, game images and other third-party materials.
-
-## License and legal notice
+## License
 
 Licenses are component-specific. The native provider and NTR decoders retain
 their MIT notices; libsm64 retains its CC0 text. Other dependencies retain
@@ -185,13 +163,24 @@ This is an unofficial fan project, unaffiliated with Nintendo. Screenshots
 and approved interface/packaging artwork depict Nintendo-owned content and
 do not grant rights to the game or its trademarks.
 
----
+## Credits
 
-<p align="center">
-  <a href="https://estebanpdn.github.io/super-mario-64-ds.html">Esteban’s Forge</a> ·
-  <a href="https://estebanpdn.github.io/discord">Discord</a> ·
-  <a href="docs/README.md">Documentation</a> ·
-  <a href="docs/legal/CREDITS.md">Credits</a> ·
-  <a href="docs/legal/THIRD_PARTY_NOTICES.md">Third-party notices</a><br>
-  <sub>Super Mario 64 DS belongs to Nintendo. This is an independent fan project.</sub>
-</p>
+- [Sébastien Breton](https://github.com/SebastienBreton/sm64ds-3ds) and SM64DS 3DS contributors — the integrated native backend.
+- [Tango](https://github.com/tangosdev/sm64ds-decomp) and sm64ds-decomp contributors — reconstruction, data formats and decoders.
+- libsm64 and mkst/sm64-port contributors — the optional movement solver and reference logic.
+- devkitPro, libctru and Citro3D contributors — Nintendo 3DS development tools and libraries.
+- Nintendo — Super Mario 64 DS and original game content.
+- EstebanPdN — adaptation, interface, diagnostics and maintenance, with help from Codex and Claude Code.
+
+See the [full credits](docs/legal/CREDITS.md) and
+[third-party notices](docs/legal/THIRD_PARTY_NOTICES.md).
+
+<a id="bug-reports"></a>
+
+## Community and bug reports
+
+[Join Discord](https://estebanpdn.github.io/discord) for discussion and testing.
+Use [GitHub issues](https://github.com/EstebanPdN/super-mario-64-3ds/issues) for
+reproducible bugs, including the visible BUILD number, console model and
+steps to reproduce. Review logs and captures before sharing them; full
+process dumps and game data must remain private.
